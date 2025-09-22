@@ -1,0 +1,47 @@
+form{
+    display:flex;
+    width:91%;
+    height:25px;
+    margin-top:40px;
+    margin-left: 5px;
+    margin-right: 30px;
+    border: 1px solid black;
+   padding: 20px 10px;
+   border-radius: 15px;
+
+
+}
+form:hover{
+
+    box-shadow:2px 3px rgb(31, 28, 28) ;
+}
+input{
+
+    padding:8px;
+    width:90%
+}
+button{
+    height: 27px;
+    width:50px;
+    background-color : rgb(54, 255, 47);
+
+}
+
+button:hover{
+    
+    background-color: aqua;
+
+}
+
+.inputTitle{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.entete{
+    margin-top: 30px;
+    margin-left: 45px;
+    font-size: 22px ;
+    font-weight: 600;
+}
